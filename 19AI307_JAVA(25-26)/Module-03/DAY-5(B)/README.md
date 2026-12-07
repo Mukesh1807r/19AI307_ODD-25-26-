@@ -17,11 +17,9 @@ To operationalize Java’s Integer wrapper class for converting, reversing, and 
 
 ## PROGRAM:
  ```
-/*
 Program to implement a Wrapper Class using Java
-Developed by: MOHAN RAJ S
-RegisterNumber: 212224100036
-*/
+Developed by: Mukesh R
+RegisterNumber: 212224240098
 ```
 
 ## SOURCE CODE:
